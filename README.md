@@ -20,7 +20,7 @@ Manual compensation estimation often leads to internal pay inequities, slow hiri
 
 ## 📁 Repository Structure
 ```text
-Ai course/
+enterprise-salary-predictor/
 ├── data/
 │   ├── raw_salary_data.csv
 │   └── processed/
@@ -37,8 +37,7 @@ Ai course/
 ├── src/
 │   ├── __init__.py
 │   ├── train.py
-│   └── predict.pygit add .
-
+│   └── predict.py
 ├── app.py
 ├── requirements.txt
 ├── .gitignore
